@@ -26,3 +26,7 @@ Potrzebne są JDK 17 lub nowszy i Android SDK (platforma 36). Ustaw `ANDROID_HOM
 ```
 
 Logika gry jest w `Game.kt` (czysty Kotlin), rysowanie kart w `CardsView.kt`, a ekran w `MainActivity.kt`.
+
+## Licencja
+
+Kod jest na licencji [MIT](LICENSE). Licencja nie obejmuje grafik kart w `app/src/main/res/drawable-nodpi/` ani ich widoku na zrzutach w `docs/`.

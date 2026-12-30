@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#F1F5EE</color>
+    <color name="accent">#1F6B45</color>
+    <color name="win">#CFE6D3</color>
+    <color name="war">#B3261E</color>
+    <color name="card">#F7F2E4</color>
+    <color name="card_edge">#9C9684</color>
+    <color name="card_black">#1B1B1B</color>
+    <color name="card_red">#B81F2A</color>
+    <color name="card_back">#1E2F52</color>
+</resources>
